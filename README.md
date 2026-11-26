@@ -1,44 +1,82 @@
 # 👋 Hi, I'm Priyanka Mohanty
 
-### Angular Developer | Full Stack Engineer
+### Angular Developer | Full Stack Developer
 
-💻 Software developer passionate about building scalable web applications and writing clean, maintainable code.
+Software Developer with **3.5+ years of experience** building and maintaining web applications using Angular, TypeScript, JavaScript, and Node.js.
 
-- 🔭 Currently working with **Angular, TypeScript, RxJS, Node.js, Express.js, and MySQL**
-- 🌱 Continuously learning backend development, software architecture, and coding best practices
-- 🧠 Practicing data structures, problem-solving, and advanced TypeScript concepts
-- 📚 Documenting my daily technical learning and coding exercises
-- 🎯 Focused on writing better code and growing as a full stack developer
+I enjoy developing scalable applications, creating reusable components, integrating REST APIs, and writing clean, maintainable code.
 
-### 🛠️ Tech Stack
-
-**Frontend**
-- Angular, TypeScript, JavaScript
-- HTML5, CSS3, Angular Material
-
-**Backend**
-- Node.js, Express.js
-- REST APIs
-
-**Database**
-- MySQL, SQL, Sequelize ORM
-
-**Tools**
-- Git, GitHub, Azure CI/CD
-
-### 📂 Featured Repositories
-
-- 📘 [Daily Learning](https://github.com/Priyanka-Mohanty26052001/daily-learning) — Daily technical notes and runnable coding exercises.
-- 🚀 [GitHub Projects](https://github.com/Priyanka-Mohanty26052001?tab=repositories) — Explore my projects and development work.
-
-### 📈 My GitHub Journey
-
-I believe in consistent learning, meaningful contributions, and continuous improvement. This profile reflects my journey as a developer through practical projects, technical learning, and collaborative development.
-
-### 🤝 Connect With Me
-
-- GitHub: [@Priyanka-Mohanty26052001](https://github.com/Priyanka-Mohanty26052001)
+- 💼 Currently working with Angular, TypeScript, RxJS, Node.js, Express.js, and MySQL.
+- ⚡ Experienced in frontend development, API integration, database operations, and application maintenance.
+- 🛠️ Interested in software architecture, performance optimization, and clean code practices.
+- 📚 Continuously exploring modern Angular features and advanced TypeScript concepts.
+- 🚀 Building practical projects to strengthen my full-stack development skills.
 
 ---
 
-⭐ *Building, learning, and improving — one commit at a time.*
+### 🛠️ Technical Skills
+
+**Frontend Development**
+- Angular, TypeScript, JavaScript
+- RxJS, Angular Material
+- HTML5, CSS3, Bootstrap
+
+**Backend Development**
+- Node.js, Express.js
+- REST API Development
+- Sequelize ORM
+
+**Database**
+- MySQL, SQL
+- Database Queries, Joins, and Optimization
+
+**Tools & Technologies**
+- Git, GitHub
+- Azure CI/CD
+- VS Code, Postman
+
+---
+
+### 🚀 Featured Projects
+
+**1. Angular Projects**
+- Angular applications using standalone components.
+- Reactive forms, routing, lazy loading, and API integration.
+- Modern Angular features including Signals and control flow.
+
+**2. Node.js REST API**
+- RESTful API development using Express.js.
+- MySQL database integration.
+- Authentication, validation, and error handling.
+
+**3. TypeScript Deep Dive**
+- Generics and Utility Types.
+- Type Narrowing and Conditional Types.
+- Mapped Types and Advanced TypeScript concepts.
+
+---
+
+### 📚 Learning & Development
+
+I believe in learning by building. I regularly document technical concepts, practice coding exercises, explore new technologies, and improve my problem-solving skills.
+
+Check out my [Daily Learning Repository](https://github.com/Priyanka-Mohanty26052001/daily-learning).
+
+---
+
+### 📊 GitHub Activity
+
+- Consistent technical learning and contributions.
+- Practical coding exercises and project development.
+- Focus on code quality and continuous improvement.
+
+---
+
+### 🤝 Let's Connect
+
+- GitHub: [Priyanka-Mohanty26052001](https://github.com/Priyanka-Mohanty26052001)
+- LinkedIn: Add your LinkedIn profile URL
+
+---
+
+⭐ *Building scalable applications, solving problems, and growing as a developer.*
